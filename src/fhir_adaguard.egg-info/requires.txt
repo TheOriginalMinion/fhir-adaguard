@@ -1,0 +1,6 @@
+
+[llm]
+google-genai>=1.0.0
+
+[test]
+pytest>=7.4.0

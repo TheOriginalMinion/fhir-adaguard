@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fhir-adaguard"
+version = "0.1.0"
+description = "Dual-process HL7 FHIR R4 interoperability completeness scoring, AdaRoute epistemic abstention, and clinical LLM hallucination auditing."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Adaobi Amanna", email = "aamanna1@alumni.jh.edu"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.4.0"]
+llm = ["google-genai>=1.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
